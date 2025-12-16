@@ -12,9 +12,9 @@ Welcome to **TUOLAT LABZ Wiki 3.0** – the ultimate interactive evolution of th
 - **Gamification**: Earn badges for contributions, quiz completions, or poll participation (e.g., "Ethical AI Advocate" badge).
 - **Voice Commands & AR Previews**: Speak queries or scan QR for augmented reality overlays on digital courtroom prototypes.
 
-**Live AI Demo**: Query the wiki with natural language → [Simulated AI Chat](https://tuolatlabz.github.io/ai-wiki-sim/) | **New: Start Interactive Quiz** → [Ethics in Legal AI Quiz](/quiz/ethics)
+**Live AI Demo**: Query the wiki with natural language → [Simulated AI Chat](Developing) |
 
-Established: December 2025 | Updated: December 15, 2025 | **Community Votes Live**: 127 votes on next feature!
+Established: December 2025 | Updated: December 15, 2025 |
 
 ---
 
@@ -26,14 +26,8 @@ Established: December 2025 | Updated: December 15, 2025 | **Community Votes Live
 
 | Aspect | Details | Interactive Twist |
 |--------|---------|-------------------|
-| **Mission** | Modernize judicial processes with AI and ethical tools. | **Live Poll**: What should our top mission priority be in 2026? <br> [ ] AI Paralegal Tools (45% votes) <br> [ ] Digital Courts (30% votes) <br> [ ] Access to Justice (25% votes) <br> *Vote and see results update!* |
-| **Vision** | Faster, fairer justice driven by diverse voices. | **Draggable Timeline**: 2025: Launch → 2026: Beta Tools → 2030: Global Adoption <br> Drag to reorder and submit your vision! |
-
-**Lady Legalz Initiative** – Women-led innovation.
-
-**Interactive Quiz**: How well do you know our focus areas?  
-1. What is a key area? (Multiple choice: AI Paralegals, Digital Forensics, etc.)  
-   - Try it: [Start Quiz](/quiz/lady-legalz) → Instant feedback: "Correct! AI-Powered Paralegal Tools help with research and drafting."
+| **Mission** | Modernize judicial processes with AI and ethical tools. 
+| **Vision** | Faster, fairer justice driven by diverse voices. 
 
 Mentorship matching: Describe your skills → AI suggests matches!
 
@@ -44,7 +38,7 @@ Mentorship matching: Describe your skills → AI suggests matches!
 **New Interactive Features**:
 - **Priority Voting Dashboard**: Upvote/downvote projects – top-voted get accelerated development!
 - **Live Code Sandbox**: Test Lady Legalz library functions right here.
-- **Interactive Gantt Chart**: Drag tasks to reschedule; community proposals auto-submitted as issues.
+
 
 ### Active Projects
 1. **Lady Legalz Python Library**  
