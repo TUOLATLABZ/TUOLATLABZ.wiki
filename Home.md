@@ -81,7 +81,7 @@ Mentorship matching: Describe your skills → AI suggests matches!
 
 ---
 
-## 📚 Resources Vault (Engage & Explore)
+## Resources Vault (Engage & Explore)
 
 **Interactive Enhancements**:
 - **Smart Recommendation Quiz**: Answer 3 questions → Get personalized resource bundle!
