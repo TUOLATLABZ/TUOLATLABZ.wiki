@@ -18,7 +18,7 @@ Established: December 2025 | Updated: December 15, 2025 | **Community Votes Live
 
 ---
 
-## 🚀 Mission & Vision (Now Interactive!)
+##  Mission & Vision (Now Interactive!)
 
 **Interactive Element**: Drag the timeline below to explore our vision milestones. Propose new ones in the comments!
 
@@ -39,7 +39,7 @@ Mentorship matching: Describe your skills → AI suggests matches!
 
 ---
 
-## 🛠️ Projects Hub (Supercharged Interactivity)
+##  Projects Hub (Supercharged Interactivity)
 
 **New Interactive Features**:
 - **Priority Voting Dashboard**: Upvote/downvote projects – top-voted get accelerated development!
@@ -121,17 +121,15 @@ Mentorship matching: Describe your skills → AI suggests matches!
 
 Join discussions: [Inline Comments Enabled – Start threading!]
 
-**Events**: Next Hackathon – Dec 20, 2025 → [RSVP & Vote on Themes](/events/hackathon)
-
 ---
 
-## 🔗 Navigation & Footer
+## Navigation & Footer
 - **Interactive Search**: Voice or text – with suggestions and filters.
 - **Dashboard**: Your Bookmarks | Badges | Votes
 - **Feedback**: Live form with sentiment analysis → "Loving the quizzes!" 
 
 This wiki is evolving with YOU! Fork, interact, and shape the future at [GitHub](https://github.com/TUOLATLABZ/TUOLATLABZ/wiki).  
 
-**Version 3.0 – Interactive Edition** | December 15, 2025 | 🌟 Total Interactions: 500+ and counting!  
+**Version 3.0 – Interactive Edition** | December 15, 2025 | Total Interactions: 500+ and counting!  
 
-Let's make legal tech interactively awesome! 🚀
+Let's make legal tech interactively awesome! 
