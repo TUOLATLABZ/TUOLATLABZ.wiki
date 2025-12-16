@@ -101,7 +101,7 @@ Mentorship matching: Describe your skills → AI suggests matches!
 
 ---
 
-## 👥 Community & Collaboration (Now More Engaging)
+##  Community & Collaboration (Now More Engaging)
 
 **New Interactives**:
 - **Live Contribution Dashboard**: See real-time PRs, issues, and your stats.
