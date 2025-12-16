@@ -15,9 +15,7 @@ Welcome to **TUOLAT LABZ Wiki 3.0** – the ultimate interactive evolution of th
 **Live AI Demo**: Query the wiki with natural language → [Simulated AI Chat](Developing) |
 
 Established: December 2025 | Updated: December 15, 2025 |
-
 ---
-
 ##  Mission & Vision (Now Interactive!)
 
 **Interactive Element**: Drag the timeline below to explore our vision milestones. Propose new ones in the comments!
@@ -30,15 +28,12 @@ Established: December 2025 | Updated: December 15, 2025 |
 | **Vision** | Faster, fairer justice driven by diverse voices. 
 
 Mentorship matching: Describe your skills → AI suggests matches!
-
 ---
-
 ##  Projects Hub (Supercharged Interactivity)
 
 **New Interactive Features**:
 - **Priority Voting Dashboard**: Upvote/downvote projects – top-voted get accelerated development!
 - **Live Code Sandbox**: Test Lady Legalz library functions right here.
-
 
 ### Active Projects
 1. **Lady Legalz Python Library**  
@@ -104,26 +99,9 @@ Mentorship matching: Describe your skills → AI suggests matches!
 
 ### How to Contribute
 1. Fork & PR  
-2. **Interactive Tutorial**: Step-by-step guided flow with checkpoints.
-
-**Live Poll**: Favorite way to contribute?  
-[ ] Code (60%) [ ] Documentation (25%) [ ] Ideas/Votes (15%)
-
-**Leaderboard Top Contributors**:  
-1. UserA – 500 pts (Badge: Pioneer)  
-2. UserB – 320 pts  
-
-Join discussions: [Inline Comments Enabled – Start threading!]
+2. Join discussions
 
 ---
-
-## Navigation & Footer
-- **Interactive Search**: Voice or text – with suggestions and filters.
-- **Dashboard**: Your Bookmarks | Badges | Votes
-- **Feedback**: Live form with sentiment analysis → "Loving the quizzes!" 
-
 This wiki is evolving with YOU! Fork, interact, and shape the future at [GitHub](https://github.com/TUOLATLABZ/TUOLATLABZ/wiki).  
 
-**Version 3.0 – Interactive Edition** | December 15, 2025 | Total Interactions: 500+ and counting!  
-
-Let's make legal tech interactively awesome! 
+**Version 3.0 – Interactive Edition** | December 15, 2025 |
